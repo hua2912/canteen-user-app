@@ -1,0 +1,32 @@
+
+{
+	"bsonType": "object",
+	"required": ["windowNo"],
+	"permission": {
+		"read": true,
+		"create": true,
+		"update": true,
+		"delete": true
+	},
+	"properties": {
+		"_id": {
+			"description": "ID，系统自动生成"
+		},
+		"createTime": {
+			"bsonType": "timestamp",
+			"description": "创建时间",
+			"forceDefaultValue": {
+				"$env": "now"
+			}
+		},
+		"windowNo": {
+			"bsonType": "string",
+			"description": "窗口号",
+			"maxLength": 32
+		},
+		"qrCodeUrl": {
+			"bsonType": "string",
+			"description": "点餐二维码云存储地址"
+		}
+	}
+}
